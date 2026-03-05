@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tempo -- 365 dots. Your own words.</title>
+  <meta name="description" content="A daily rhythm app with no streaks, no scores, no notifications. Just one question in the morning, one in the evening, and a dot that fills. Free for iOS and Android.">
+  <meta property="og:title" content="Tempo -- 365 dots. Your own words.">
+  <meta property="og:description" content="A daily rhythm app with no streaks, no scores, no notifications. Just one question in the morning, one in the evening, and a dot that fills.">
+  <meta property="og:image" content="assets/og-image.png">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#F5F0EB">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400&family=Lora:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Section 1: Hero -->
+  <header class="section section--hero" aria-label="Tempo">
+    <div class="hero-dot" aria-hidden="true"></div>
+    <h1 class="hero-headline">365 days. One question.<br>Your own words.</h1>
+    <div class="hero-buttons">
+      <a href="#" class="button" aria-label="Download Tempo for iOS">Download for iOS</a>
+      <a href="#" class="button" aria-label="Download Tempo for Android">Download for Android</a>
+    </div>
+    <div class="scroll-hint" aria-hidden="true">
+      <svg width="16" height="24" viewBox="0 0 16 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M8 4L8 20M8 20L2 14M8 20L14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Section 2: The Problem -->
+    <section class="section section--problem" aria-label="The problem with other apps">
+      <div class="section-content fade-in">
+        <p class="prose prose--large">
+          You've tried the habit trackers.<br>
+          The meditation apps.<br>
+          The journals with streak counters.
+        </p>
+        <p class="prose prose--large">
+          They all promised calm.<br>
+          Then measured how calm you were.
+        </p>
+      </div>
+    </section>
+
+    <!-- Section 3: What Tempo Is -->
+    <section class="section section--what" aria-label="What Tempo is">
+      <div class="section-content fade-in">
+        <h2 class="heading">Tempo is different.</h2>
+        <p class="prose">
+          One question in the morning.<br>
+          One question in the evening.<br>
+          A dot fills. That's it.
+        </p>
+        <p class="prose">
+          No score. No streak. No judgment.<br>
+          Just a small mark that says: I was here today.
+        </p>
+        <div class="mockup">
+          <img src="assets/screenshots/year-view.webp"
+               alt="Tempo app year view showing 365 dots arranged by month, some filled in warm brown, others empty"
+               loading="lazy"
+               width="280"
+               height="560">
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: What You Won't Find -->
+    <section class="section section--anti" aria-label="What you won't find">
+      <div class="section-content fade-in">
+        <h2 class="heading">What you won't find here.</h2>
+        <div class="anti-grid" role="list">
+          <span class="anti-item" role="listitem">No streaks.</span>
+          <span class="anti-item" role="listitem">No scores.</span>
+          <span class="anti-item" role="listitem">No notifications.</span>
+          <span class="anti-item" role="listitem">No data sent anywhere.</span>
+          <span class="anti-item" role="listitem">No AI insights.</span>
+          <span class="anti-item" role="listitem">No subscription.</span>
+        </div>
+        <p class="prose prose--anchor">
+          Empty dots are not failures.<br>
+          They're just days you didn't open the app.<br>
+          Both are fine.
+        </p>
+      </div>
+    </section>
+
+    <!-- Section 5: How It Works -->
+    <section class="section section--how" aria-label="How Tempo works">
+      <div class="section-content fade-in">
+        <div class="moments">
+
+          <div class="moment">
+            <div class="mockup mockup--small">
+              <img src="assets/screenshots/morning.webp"
+                   alt="Tempo morning prompt screen asking: What deserves your attention today?"
+                   loading="lazy"
+                   width="240"
+                   height="480">
+            </div>
+            <span class="moment-label">morning</span>
+            <p class="prose prose--small">
+              "What deserves your attention today?"<br>
+              Ten seconds. A few words. Or nothing at all.
+            </p>
+          </div>
+
+          <div class="moment">
+            <div class="mockup mockup--small">
+              <img src="assets/screenshots/evening.webp"
+                   alt="Tempo evening prompt screen asking: What did you actually notice today?"
+                   loading="lazy"
+                   width="240"
+                   height="480">
+            </div>
+            <span class="moment-label">evening</span>
+            <p class="prose prose--small">
+              "What did you actually notice today?"<br>
+              Your words come back exactly as you wrote them.
+            </p>
+          </div>
+
+          <div class="moment">
+            <div class="mockup mockup--small">
+              <img src="assets/screenshots/year-view.webp"
+                   alt="Tempo year view showing 365 dots, each representing a day you chose to notice something"
+                   loading="lazy"
+                   width="240"
+                   height="480">
+            </div>
+            <span class="moment-label">your year</span>
+            <p class="prose prose--small">
+              365 dots. Each one a moment you chose to notice something about your day.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Privacy Promise -->
+    <section class="section section--privacy" aria-label="Privacy promise">
+      <div class="section-content fade-in">
+        <h2 class="heading">Your words stay yours.</h2>
+        <p class="prose">
+          No account. No server. No tracking.<br>
+          Your data lives on your phone and nowhere else.
+        </p>
+        <p class="prose">
+          We don't know what you wrote.<br>
+          We don't know if you opened the app.<br>
+          That's how it should be.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Section 7: Footer -->
+  <footer class="section section--footer" aria-label="Download and credits">
+    <div class="section-content fade-in">
+      <div class="footer-dot" aria-hidden="true"></div>
+      <div class="hero-buttons">
+        <a href="#" class="button" aria-label="Download Tempo for iOS">Download for iOS</a>
+        <a href="#" class="button" aria-label="Download Tempo for Android">Download for Android</a>
+      </div>
+      <p class="prose prose--muted">Free. No ads. No subscription.</p>
+      <hr class="divider">
+      <div class="footer-credits">
+        <div class="footer-left">
+          <span class="chrome">tempo</span>
+          <span class="chrome">does less on purpose.</span>
+        </div>
+        <div class="footer-right">
+          <span class="chrome">made by marco simioni</span>
+          <span class="chrome">berlin</span>
+          <a href="#" class="chrome chrome--link">support tempo</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    if ('IntersectionObserver' in window) {
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.15 });
+
+      document.querySelectorAll('.fade-in').forEach(function (el) {
+        observer.observe(el);
+      });
+    } else {
+      document.querySelectorAll('.fade-in').forEach(function (el) {
+        el.classList.add('is-visible');
+      });
+    }
+  </script>
+
+</body>
+</html>
